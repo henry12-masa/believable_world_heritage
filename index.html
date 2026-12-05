@@ -11,6 +11,22 @@ body{margin:0;font-family:"Yu Gothic","Hiragino Sans",sans-serif;background:line
 .game{width:100%;max-width:790px;background:rgba(0,0,0,.64);border:2px solid #fbbf24;border-radius:18px;padding:26px;box-shadow:0 14px 35px rgba(0,0,0,.35);}
 h1{text-align:center;color:#fde68a;margin-top:0;}.sub{text-align:center;color:#eee;margin-bottom:20px;line-height:1.7}.status{display:flex;justify-content:space-between;color:#fde68a;font-weight:bold;margin-bottom:18px;}.heritage-card{background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(16,185,129,.10));border:1px solid rgba(251,191,36,.45);border-radius:18px;padding:18px;margin-bottom:18px;}.frame{min-height:220px;border-radius:14px;border:7px solid #92400e;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.35),transparent 18%),linear-gradient(135deg,#064e3b,#78350f,#111827);display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;box-shadow:inset 0 0 0 4px rgba(255,255,255,.12);}.frame-title{font-size:1.35rem;font-weight:bold;line-height:1.7;text-shadow:0 2px 8px #000;}.question{padding:18px 2px 2px;line-height:1.8;font-size:1.12rem;}.hint{margin-top:10px;color:#e5e7eb;font-size:.95rem;line-height:1.7;background:rgba(0,0,0,.22);padding:12px;border-radius:12px;}.choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;}button{border:none;border-radius:12px;padding:15px;font-size:1rem;font-weight:bold;cursor:pointer;background:#fffbeb;color:#451a03;transition:.15s;}button:hover{background:#fef3c7;transform:translateY(-1px)}button.correct{background:#22c55e;color:#fff}button.wrong{background:#dc2626;color:#fff}button:disabled{cursor:not-allowed;transform:none}.result{margin-top:18px;min-height:54px;line-height:1.7;font-weight:bold}.explain{color:#eee;margin-top:8px;font-weight:normal}.restart{display:none;margin-top:20px;width:100%;background:#f59e0b;color:#111827}.ad-area{width:320px;min-width:320px;position:sticky;top:20px}.ad-box{background:rgba(0,0,0,.5);border:2px solid #fbbf24;border-radius:14px;padding:12px}.ad-title{text-align:center;color:#fde68a;font-weight:bold;margin-bottom:10px}.note{margin-top:18px;color:#cbd5e1;font-size:.9rem;line-height:1.7}.tag{display:inline-block;margin-top:10px;padding:6px 10px;border-radius:999px;background:rgba(251,191,36,.18);color:#fde68a;font-size:.85rem;font-weight:bold}@media(max-width:1000px){.layout{flex-direction:column;align-items:center}.ad-area{width:100%;min-width:auto;position:static}.choices{grid-template-columns:1fr}.frame{min-height:190px}}
 </style>
+<!-- aio:head -->
+<meta name="description" content="存在しそうな世界遺産クイズ。4択クイズに無料・登録不要で挑戦できます。">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://believable-world-heritage.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="存在しそうな世界遺産クイズ">
+<meta property="og:description" content="存在しそうな世界遺産クイズ。4択クイズに無料・登録不要で挑戦できます。">
+<meta property="og:url" content="https://believable-world-heritage.vercel.app/">
+<meta property="og:site_name" content="存在しそうな世界遺産クイズ">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="text/markdown" title="llms.txt" href="https://believable-world-heritage.vercel.app/llms.txt">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"存在しそうな世界遺産クイズ","description":"存在しそうな世界遺産クイズ。4択クイズに無料・登録不要で挑戦できます。","inLanguage":"ja","@id":"https://believable-world-heritage.vercel.app/#website","url":"https://believable-world-heritage.vercel.app/"},{"@type":"WebPage","name":"存在しそうな世界遺産クイズ","description":"存在しそうな世界遺産クイズ。4択クイズに無料・登録不要で挑戦できます。","inLanguage":"ja","dateModified":"2026-12-05","@id":"https://believable-world-heritage.vercel.app/#webpage","url":"https://believable-world-heritage.vercel.app/","isPartOf":{"@id":"https://believable-world-heritage.vercel.app/#website"}},{"@type":"Quiz","name":"存在しそうな世界遺産クイズ","description":"存在しそうな世界遺産クイズ。4択クイズに無料・登録不要で挑戦できます。","inLanguage":"ja","isAccessibleForFree":true,"learningResourceType":"クイズ","educationalUse":"自己学習・腕試し","url":"https://believable-world-heritage.vercel.app/"},{"@type":"FAQPage","@id":"https://believable-world-heritage.vercel.app/#faq","mainEntity":[{"@type":"Question","name":"「存在しそうな世界遺産クイズ」は無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。"}},{"@type":"Question","name":"スマートフォンでも解けますか？","acceptedAnswer":{"@type":"Answer","text":"はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。"}}]}]}
+</script>
+<!-- /aio:head -->
 </head>
 <body>
 <div class="layout">
@@ -286,5 +302,17 @@ function checkAnswer(button,choice){if(lock)return;lock=true;const q=questions[c
 function finishGame(){document.getElementById("frameTitle").textContent="判定終了！";document.getElementById("question").textContent=`50問終了！ ${score}問正解！`;document.getElementById("hint").innerHTML="世界遺産っぽい名前にどれだけだまされなかった？ 実在名は意外と長く、架空名は少しロマンチックすぎることがあります。";document.getElementById("choices").innerHTML="";let message="";if(score>=45){message="世界遺産マスター！名前の違和感をかなり見抜けています！";}else if(score>=30){message="かなり良い成績！実在感と架空っぽさの判定ができています！";}else{message="もう一度挑戦して、正式名称っぽさと作り物っぽさの違いをつかもう！";}document.getElementById("result").innerHTML=message;document.getElementById("restart").style.display="block";}
 function restartGame(){startGame();}startGame();
 </script>
+<!-- aio:about -->
+<section id="about-site" aria-labelledby="about-site-h" style="max-width:960px;margin:32px auto 0;padding:20px 16px;border-top:1px solid rgba(128,128,128,.3);font-size:14px;line-height:1.8;text-align:left">
+<h2 id="about-site-h" style="font-size:1.15em;margin:0 0 8px">存在しそうな世界遺産クイズについて</h2>
+<p style="margin:0 0 12px">「存在しそうな世界遺産クイズ」は、ブラウザで遊べる無料のクイズサイトです。会員登録やアプリのインストールは不要で、スマートフォン・パソコンのどちらからでもすぐに挑戦できます。</p>
+<h3 style="font-size:1.05em;margin:16px 0 6px">よくある質問</h3>
+<dl style="margin:0">
+<dt style="font-weight:700;margin-top:8px">「存在しそうな世界遺産クイズ」は無料で使えますか？</dt><dd style="margin:2px 0 0 1em">はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。</dd>
+<dt style="font-weight:700;margin-top:8px">スマートフォンでも解けますか？</dt><dd style="margin:2px 0 0 1em">はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。</dd>
+</dl>
+<p style="margin:12px 0 0;font-size:12px;opacity:.75">最終更新：<time datetime="2026-12-05">2026年12月05日</time></p>
+</section>
+<!-- /aio:about -->
 </body>
 </html>
